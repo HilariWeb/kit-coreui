@@ -66,10 +66,28 @@ composer install
 ```
 
 ### Paso 3: Configurar Variables de Entorno y Clave de App
-Copia el archivo `.env.example` a `.env` (si aún no existe) y genera la clave criptográfica:
+Copia el archivo `.env.example` a `.env` (si aún no existe), configura los datos de conexión a tu base de datos y genera la clave criptográfica:
 
 ```bash
 cp .env.example .env
+```
+
+Configura los datos de conexión en `.env` (o mantén `DB_CONNECTION=sqlite` por defecto):
+
+```env
+APP_NAME="CoreUI Starter Kit"
+APP_LOCALE=es
+APP_FALLBACK_LOCALE=es
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=kit_coreui
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+```bash
 php artisan key:generate
 ```
 
