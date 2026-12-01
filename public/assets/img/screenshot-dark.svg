@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <filter id="shadowDark" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <!-- Background (Dark Mode) -->
+  <rect width="1200" height="675" fill="#181924"/>
+
+  <!-- Left Sidebar (Official Dark CoreUI Style) -->
+  <rect x="0" y="0" width="240" height="675" fill="#212631"/>
+  
+  <!-- Sidebar Header with CoreUI Logo -->
+  <rect x="0" y="0" width="240" height="64" fill="#1d222b"/>
+  <rect x="20" y="20" width="24" height="24" rx="4" fill="#0d6efd"/>
+  <text x="26" y="37" font-family="sans-serif" font-size="14" font-weight="900" fill="#ffffff">C</text>
+  <text x="52" y="37" font-family="sans-serif" font-size="16" font-weight="800" fill="#ffffff" letter-spacing="1">COREUI</text>
+
+  <!-- Sidebar Nav -->
+  <!-- Active Dashboard Item -->
+  <rect x="0" y="74" width="240" height="42" fill="#0d6efd"/>
+  <circle cx="30" cy="95" r="7" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M30 91 L30 95 L33 97" stroke="#ffffff" stroke-width="2"/>
+  <text x="48" y="99" font-family="sans-serif" font-size="13" font-weight="600" fill="#ffffff">Dashboard</text>
+  <rect x="185" y="86" width="38" height="18" rx="4" fill="#0dcaf0"/>
+  <text x="193" y="99" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">NEW</text>
+
+  <!-- Section 1 -->
+  <text x="20" y="142" font-family="sans-serif" font-size="10" font-weight="700" fill="#6d7d9c" letter-spacing="0.5">ADMINISTRACIÓN</text>
+  <circle cx="30" cy="165" r="5" fill="#8f95b2"/>
+  <text x="48" y="170" font-family="sans-serif" font-size="13" fill="#cfd4de">Usuarios</text>
+  <rect x="192" y="157" width="28" height="18" rx="4" fill="#5856d6"/>
+  <text x="199" y="170" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">11</text>
+
+  <circle cx="30" cy="205" r="5" fill="#8f95b2"/>
+  <text x="48" y="210" font-family="sans-serif" font-size="13" fill="#cfd4de">Nuevo Usuario</text>
+
+  <!-- Section 2 -->
+  <text x="20" y="250" font-family="sans-serif" font-size="10" font-weight="700" fill="#6d7d9c" letter-spacing="0.5">RECURSOS &amp; EXTRAS</text>
+  <circle cx="30" cy="275" r="5" fill="#8f95b2"/>
+  <text x="48" y="280" font-family="sans-serif" font-size="13" fill="#cfd4de">Documentación</text>
+  <rect x="180" y="267" width="40" height="18" rx="4" fill="#f9b115"/>
+  <text x="186" y="280" font-family="sans-serif" font-size="10" font-weight="700" fill="#000000">HTML</text>
+
+  <circle cx="30" cy="315" r="5" fill="#8f95b2"/>
+  <text x="48" y="320" font-family="sans-serif" font-size="13" fill="#cfd4de">Portafolio LaraStack</text>
+
+  <!-- Top Navbar Dark -->
+  <rect x="240" y="0" width="960" height="64" fill="#212631" stroke="#2d323e" stroke-width="1"/>
+  <text x="260" y="38" font-family="sans-serif" font-size="18" fill="#f8f9fa">☰</text>
+
+  <!-- Search pill Dark -->
+  <rect x="290" y="16" width="220" height="32" rx="4" fill="#181924" stroke="#2d323e" stroke-width="1"/>
+  <text x="305" y="36" font-family="sans-serif" font-size="12" fill="#8a93a2">🔍 Search</text>
+  <rect x="465" y="22" width="35" height="20" rx="3" fill="#212631" stroke="#2d323e"/>
+  <text x="470" y="36" font-family="sans-serif" font-size="9" fill="#8a93a2">Ctrl /</text>
+
+  <!-- Navbar Right Dark -->
+  <circle cx="1060" cy="32" r="14" fill="#181924"/>
+  <text x="1055" y="36" font-family="sans-serif" font-size="12" fill="#adb5bd">🌙</text>
+  <circle cx="1140" cy="32" r="16" fill="#5856d6"/>
+  <text x="1135" y="37" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">A</text>
+
+  <!-- Breadcrumbs Dark -->
+  <rect x="240" y="64" width="960" height="38" fill="#181924" stroke="#2d323e" stroke-width="1"/>
+  <text x="260" y="88" font-family="sans-serif" font-size="12" fill="#5856d6">Home</text>
+  <text x="295" y="88" font-family="sans-serif" font-size="12" fill="#8a93a2">/</text>
+  <text x="305" y="88" font-family="sans-serif" font-size="12" fill="#8a93a2">Dashboard</text>
+
+  <!-- 4 Colored CoreUI Widgets Row -->
+  <g filter="url(#shadowDark)">
+    <!-- Card 1 -->
+    <rect x="260" y="115" width="215" height="110" rx="6" fill="#5856d6"/>
+    <text x="275" y="142" font-family="sans-serif" font-size="18" font-weight="700" fill="#ffffff">26K</text>
+    <text x="315" y="142" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.7)">(-12.4% ↓)</text>
+    <text x="275" y="160" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.8)">Users</text>
+    <path d="M260,205 Q310,218 360,195 T430,200 T475,185 L475,225 L260,225 Z" fill="rgba(255,255,255,0.2)"/>
+    <path d="M260,205 Q310,218 360,195 T430,200 T475,185" fill="none" stroke="#ffffff" stroke-width="2"/>
+
+    <!-- Card 2 -->
+    <rect x="495" y="115" width="215" height="110" rx="6" fill="#39f"/>
+    <text x="510" y="142" font-family="sans-serif" font-size="18" font-weight="700" fill="#ffffff">$6.200</text>
+    <text x="565" y="142" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.7)">(40.9% ↑)</text>
+    <text x="510" y="160" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.8)">Income</text>
+    <path d="M495,210 Q550,185 600,195 T710,180 L710,225 L495,225 Z" fill="rgba(255,255,255,0.2)"/>
+    <path d="M495,210 Q550,185 600,195 T710,180" fill="none" stroke="#ffffff" stroke-width="2"/>
+
+    <!-- Card 3 -->
+    <rect x="730" y="115" width="215" height="110" rx="6" fill="#f9b115"/>
+    <text x="745" y="142" font-family="sans-serif" font-size="18" font-weight="700" fill="#ffffff">2.49%</text>
+    <text x="800" y="142" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.7)">(84.7% ↑)</text>
+    <text x="745" y="160" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.8)">Conversion Rate</text>
+    <path d="M730,195 Q780,215 840,190 T945,210 L945,225 L730,225 Z" fill="rgba(255,255,255,0.2)"/>
+    <path d="M730,195 Q780,215 840,190 T945,210" fill="none" stroke="#ffffff" stroke-width="2"/>
+
+    <!-- Card 4 -->
+    <rect x="965" y="115" width="215" height="110" rx="6" fill="#e55353"/>
+    <text x="980" y="142" font-family="sans-serif" font-size="18" font-weight="700" fill="#ffffff">44K</text>
+    <text x="1025" y="142" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.7)">(-23.6% ↓)</text>
+    <text x="980" y="160" font-family="sans-serif" font-size="11" fill="rgba(255,255,255,0.8)">Sessions</text>
+    <rect x="990" y="205" width="10" height="20" fill="rgba(255,255,255,0.5)"/>
+    <rect x="1010" y="195" width="10" height="30" fill="rgba(255,255,255,0.7)"/>
+    <rect x="1030" y="185" width="10" height="40" fill="#ffffff"/>
+    <rect x="1050" y="200" width="10" height="25" fill="rgba(255,255,255,0.6)"/>
+    <rect x="1070" y="190" width="10" height="35" fill="rgba(255,255,255,0.8)"/>
+    <rect x="1090" y="180" width="10" height="45" fill="#ffffff"/>
+    <rect x="1110" y="195" width="10" height="30" fill="rgba(255,255,255,0.7)"/>
+  </g>
+
+  <!-- Main Traffic Chart Card Dark -->
+  <g filter="url(#shadowDark)">
+    <rect x="260" y="240" width="920" height="380" rx="6" fill="#212631" stroke="#2d323e" stroke-width="1"/>
+    <text x="280" y="270" font-family="sans-serif" font-size="16" font-weight="700" fill="#f8f9fa">Traffic</text>
+    <text x="280" y="288" font-family="sans-serif" font-size="11" fill="#8a93a2">October 2025 - April 2026</text>
+
+    <!-- Time Period Selector Dark -->
+    <rect x="1000" y="255" width="120" height="26" rx="4" fill="#181924" stroke="#2d323e"/>
+    <text x="1015" y="272" font-family="sans-serif" font-size="11" fill="#6d7d9c">Day</text>
+    <rect x="1040" y="255" width="45" height="26" fill="#5856d6"/>
+    <text x="1048" y="272" font-family="sans-serif" font-size="11" font-weight="600" fill="#ffffff">Month</text>
+    <text x="1092" y="272" font-family="sans-serif" font-size="11" fill="#6d7d9c">Year</text>
+
+    <rect x="1130" y="255" width="30" height="26" rx="4" fill="#5856d6"/>
+    <text x="1138" y="272" font-family="sans-serif" font-size="12" fill="#ffffff">☁</text>
+
+    <!-- Grid lines Dark -->
+    <line x1="280" y1="340" x2="1160" y2="340" stroke="#2d323e" stroke-width="1"/>
+    <text x="265" y="343" font-family="sans-serif" font-size="10" fill="#8a93a2">200</text>
+    <line x1="280" y1="410" x2="1160" y2="410" stroke="#2d323e" stroke-width="1"/>
+    <text x="265" y="413" font-family="sans-serif" font-size="10" fill="#8a93a2">150</text>
+    <line x1="280" y1="480" x2="1160" y2="480" stroke="#2d323e" stroke-width="1"/>
+    <text x="265" y="483" font-family="sans-serif" font-size="10" fill="#8a93a2">100</text>
+
+    <!-- Curves -->
+    <path d="M280,390 C400,430 520,320 640,335 C760,350 820,530 940,350 C1040,390 1100,470 1160,490 L1160,530 L280,530 Z" fill="rgba(57,153,255,0.15)"/>
+    <path d="M280,390 C400,430 520,320 640,335 C760,350 820,530 940,350 C1040,390 1100,470 1160,490" fill="none" stroke="#39f" stroke-width="2.5"/>
+    <path d="M280,345 C380,355 460,480 580,500 C700,520 800,440 920,350 C1020,360 1100,420 1160,440" fill="none" stroke="#2eb85c" stroke-width="2.5"/>
+
+    <!-- X Axis Labels -->
+    <text x="275" y="550" font-family="sans-serif" font-size="10" fill="#8a93a2">October</text>
+    <text x="420" y="550" font-family="sans-serif" font-size="10" fill="#8a93a2">November</text>
+    <text x="565" y="550" font-family="sans-serif" font-size="10" fill="#8a93a2">December</text>
+    <text x="715" y="550" font-family="sans-serif" font-size="10" fill="#8a93a2">January</text>
+    <text x="860" y="550" font-family="sans-serif" font-size="10" fill="#8a93a2">February</text>
+    <text x="1010" y="550" font-family="sans-serif" font-size="10" fill="#8a93a2">March</text>
+    <text x="1145" y="550" font-family="sans-serif" font-size="10" fill="#8a93a2">April</text>
+
+    <!-- Footer Metrics -->
+    <line x1="260" y1="565" x2="1180" y2="565" stroke="#2d323e" stroke-width="1"/>
+    <text x="320" y="585" font-family="sans-serif" font-size="11" fill="#8a93a2">Visitas (40%)</text>
+    <rect x="320" y="593" width="120" height="4" rx="2" fill="#2eb85c"/>
+    <text x="540" y="585" font-family="sans-serif" font-size="11" fill="#8a93a2">Únicos (20%)</text>
+    <rect x="540" y="593" width="120" height="4" rx="2" fill="#39f"/>
+    <text x="760" y="585" font-family="sans-serif" font-size="11" fill="#8a93a2">Páginas (60%)</text>
+    <rect x="760" y="593" width="120" height="4" rx="2" fill="#f9b115"/>
+    <text x="980" y="585" font-family="sans-serif" font-size="11" fill="#8a93a2">Nuevos Usuarios (80%)</text>
+    <rect x="980" y="593" width="120" height="4" rx="2" fill="#e55353"/>
+  </g>
+</svg>
